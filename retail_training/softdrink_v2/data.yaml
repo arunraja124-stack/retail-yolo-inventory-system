@@ -1,0 +1,14 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+
+names: ['Coca Cola Bottle', 'Coca Cola Can', 'Fanta Bottle', 'Fanta Can', 'Orange Bottle', 'Pepsi Bottle', 'Pepsi Can']
+
+roboflow:
+  workspace: ai-wz0f1
+  project: revisedprojectdetection-woooo
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ai-wz0f1/revisedprojectdetection-woooo/dataset/1

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+yolo_retail/
+venv/
+
+# YOLO
+runs/
+autodistill/
+
+# Upload & output
+uploads/
+outputs/
+
+# Node
+node_modules/
+
+# Model weights
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
